@@ -1,0 +1,39 @@
+h, you mean how to install GitHub Desktop on Ubuntu Linux, step by step!
+
+Let's start from the beginning.
+Step 1: Open Terminal
+
+Press Ctrl + Alt + T.
+Step 2: Download GitHub Desktop
+
+Copy and paste:
+
+cd ~/Downloads
+
+Then:
+
+wget https://github.com/shiftkey/desktop/releases/download/release-3.4.13-linux1/GitHubDesktop-linux-amd64-3.4.13-linux1.deb
+
+Step 3: Install
+
+After downloading, enter:
+
+sudo apt install ./GitHubDesktop-linux-amd64-3.4.13-linux1.deb
+
+Enter your Ubuntu password if requested.
+Step 4: Open GitHub Desktop
+
+Enter:
+
+github-desktop
+
+Step 5: Sign in
+
+    Click Sign in to GitHub.com.
+    Your browser will open.
+    Authorize GitHub Desktop.
+    Return to the application.
+
+That's it!
+
+If Step 2 gives an error, send me the error message. I'll help you fix it.
